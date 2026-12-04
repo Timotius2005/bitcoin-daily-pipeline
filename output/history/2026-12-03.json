@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-04T01:26:48+00:00",
+  "data_as_of": "2026-12-03",
+  "symbol": "BTCUSDT",
+  "price": {
+    "close": 52853.16,
+    "open": 58934.83,
+    "high": 59639.82,
+    "low": 50855.0,
+    "change_1d_pct": -10.32,
+    "change_7d_pct": -12.75,
+    "change_30d_pct": -31.76
+  },
+  "indicators": {
+    "rsi14": 17.96,
+    "ma20": 60868.46,
+    "ma50": 71432.49,
+    "macd_line": -4061.76,
+    "macd_signal": -4099.57,
+    "macd_hist": 37.8,
+    "bb_upper": 66350.29,
+    "bb_middle": 60868.46,
+    "bb_lower": 55386.63,
+    "bb_percent_b": -0.231,
+    "volume": 126859.15,
+    "volume_ma20": 29423.59,
+    "volume_ratio": 4.31,
+    "atr14": 3190.67,
+    "atr_pct": 6.037,
+    "atr_pct_percentile": 99.7,
+    "adx14": 49.32,
+    "plus_di": 9.76,
+    "minus_di": 41.28,
+    "obv_above_sma20": false
+  },
+  "sentiment": {
+    "fear_greed": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "date": "2026-12-04",
+      "value_yesterday": 13
+    },
+    "btc_dominance_pct": 55.43,
+    "market_cap_change_24h_pct": -9.29
+  },
+  "signals": [
+    {
+      "id": "ma20_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -40,
+      "label": "MA20 di bawah MA50",
+      "detail": "MA20 60,868 < MA50 71,432 - struktur tren jangka pendek turun"
+    },
+    {
+      "id": "price_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -30,
+      "label": "Harga di bawah MA50",
+      "detail": "Close 52,853 vs MA50 71,432"
+    },
+    {
+      "id": "adx_tren_kuat",
+      "category": "trend",
+      "kind": "info",
+      "direction": "neutral",
+      "score": 0,
+      "label": "Tren kuat",
+      "detail": "ADX(14) 49.3 - +DI 9.8 vs -DI 41.3"
+    },
+    {
+      "id": "rsi_oversold",
+      "category": "momentum",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 50,
+      "label": "RSI oversold",
+      "detail": "RSI(14) 18.0 di bawah 30"
+    },
+    {
+      "id": "macd_hist_positif",
+      "category": "momentum",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 25,
+      "label": "Histogram MACD positif",
+      "detail": "Histogram 37.8 - momentum masih di sisi naik"
+    },
+    {
+      "id": "bb_break_bawah",
+      "category": "volatility",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 60,
+      "label": "Harga menembus lower Bollinger Band",
+      "detail": "Close 52,853 di bawah lower band 55,387"
+    },
+    {
+      "id": "volume_spike_turun",
+      "category": "volatility",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -40,
+      "label": "Lonjakan volume pada candle merah",
+      "detail": "Volume 4.3x rata-rata 20 hari"
+    },
+    {
+      "id": "obv_konfirmasi_turun",
+      "category": "volatility",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -25,
+      "label": "Volume mengonfirmasi penurunan",
+      "detail": "OBV di bawah rata-rata 20 hari, harga di bawah MA20"
+    },
+    {
+      "id": "atr_volatilitas_ekstrem",
+      "category": "volatility",
+      "kind": "info",
+      "direction": "neutral",
+      "score": 0,
+      "label": "Volatilitas ekstrem",
+      "detail": "ATR 6.04% dari harga - persentil 100 dalam 180 hari"
+    },
+    {
+      "id": "fear_greed",
+      "category": "sentiment",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 88,
+      "label": "Sentimen pasar: Extreme Fear",
+      "detail": "Fear & Greed Index 6 (Extreme Fear)"
+    }
+  ],
+  "scores": {
+    "composite": 16,
+    "label": "netral",
+    "by_category": {
+      "trend": -70,
+      "momentum": 75,
+      "volatility": -5,
+      "sentiment": 88
+    },
+    "weights_used": {
+      "trend": 0.35,
+      "momentum": 0.25,
+      "sentiment": 0.25,
+      "volatility": 0.15
+    },
+    "adjustments": []
+  },
+  "meta": {
+    "candles_used": 200,
+    "fetched_at": "2026-12-04T01:26:48+00:00",
+    "fetch_errors": {},
+    "scoring_version": 2
+  }
+}
