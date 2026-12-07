@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-06T08:06:50+00:00",
-  "data_as_of": "2026-12-05",
+  "generated_at": "2026-12-07T08:53:32+00:00",
+  "data_as_of": "2026-12-06",
   "symbol": "BTCUSDT",
   "price": {
-    "close": 43078.71,
-    "open": 45500.0,
-    "high": 45937.5,
-    "low": 40832.87,
-    "change_1d_pct": -5.32,
-    "change_7d_pct": -27.44,
-    "change_30d_pct": -43.38
+    "close": 46428.74,
+    "open": 43077.93,
+    "high": 47314.31,
+    "low": 42938.99,
+    "change_1d_pct": 7.78,
+    "change_7d_pct": -22.64,
+    "change_30d_pct": -38.78
   },
   "indicators": {
-    "rsi14": 11.35,
-    "ma20": 58822.34,
-    "ma50": 69926.84,
-    "macd_line": -5652.04,
-    "macd_signal": -4534.33,
-    "macd_hist": -1117.7,
-    "bb_upper": 69669.68,
-    "bb_middle": 58822.34,
-    "bb_lower": 47975.01,
-    "bb_percent_b": -0.226,
-    "volume": 130651.81,
-    "volume_ma20": 39178.07,
-    "volume_ratio": 3.33,
-    "atr14": 3887.63,
-    "atr_pct": 9.024,
-    "atr_pct_percentile": 99.7,
-    "adx14": 52.66,
-    "plus_di": 6.9,
-    "minus_di": 46.46,
+    "rsi14": 22.48,
+    "ma20": 57899.64,
+    "ma50": 69225.59,
+    "macd_line": -5928.16,
+    "macd_signal": -4813.1,
+    "macd_hist": -1115.06,
+    "bb_upper": 69631.36,
+    "bb_middle": 57899.64,
+    "bb_lower": 46167.91,
+    "bb_percent_b": 0.011,
+    "volume": 44661.41,
+    "volume_ma20": 40314.68,
+    "volume_ratio": 1.11,
+    "atr14": 3922.47,
+    "atr_pct": 8.448,
+    "atr_pct_percentile": 99.2,
+    "adx14": 53.59,
+    "plus_di": 8.86,
+    "minus_di": 42.76,
     "obv_above_sma20": false
   },
   "sentiment": {
     "fear_greed": {
-      "value": 8,
+      "value": 6,
       "classification": "Extreme Fear",
-      "date": "2026-12-06",
-      "value_yesterday": 9
+      "date": "2026-12-07",
+      "value_yesterday": 8
     },
-    "btc_dominance_pct": 52.84,
-    "market_cap_change_24h_pct": -4.0
+    "btc_dominance_pct": 55.25,
+    "market_cap_change_24h_pct": 4.03
   },
   "signals": [
     {
@@ -51,7 +51,7 @@
       "direction": "bearish",
       "score": -40,
       "label": "MA20 di bawah MA50",
-      "detail": "MA20 58,822 < MA50 69,927 - struktur tren jangka pendek turun"
+      "detail": "MA20 57,900 < MA50 69,226 - struktur tren jangka pendek turun"
     },
     {
       "id": "price_below_ma50",
@@ -60,7 +60,7 @@
       "direction": "bearish",
       "score": -30,
       "label": "Harga di bawah MA50",
-      "detail": "Close 43,079 vs MA50 69,927"
+      "detail": "Close 46,429 vs MA50 69,226"
     },
     {
       "id": "adx_tren_kuat",
@@ -69,7 +69,7 @@
       "direction": "neutral",
       "score": 0,
       "label": "Tren kuat",
-      "detail": "ADX(14) 52.7 - +DI 6.9 vs -DI 46.5"
+      "detail": "ADX(14) 53.6 - +DI 8.9 vs -DI 42.8"
     },
     {
       "id": "rsi_oversold",
@@ -78,7 +78,7 @@
       "direction": "bullish",
       "score": 50,
       "label": "RSI oversold",
-      "detail": "RSI(14) 11.4 di bawah 30"
+      "detail": "RSI(14) 22.5 di bawah 30"
     },
     {
       "id": "macd_bearish_cross",
@@ -87,25 +87,7 @@
       "direction": "bearish",
       "score": -50,
       "label": "MACD cross bearish",
-      "detail": "MACD memotong signal line ke bawah 1 hari lalu"
-    },
-    {
-      "id": "bb_break_bawah",
-      "category": "volatility",
-      "kind": "score",
-      "direction": "bullish",
-      "score": 60,
-      "label": "Harga menembus lower Bollinger Band",
-      "detail": "Close 43,079 di bawah lower band 47,975"
-    },
-    {
-      "id": "volume_spike_turun",
-      "category": "volatility",
-      "kind": "score",
-      "direction": "bearish",
-      "score": -40,
-      "label": "Lonjakan volume pada candle merah",
-      "detail": "Volume 3.3x rata-rata 20 hari"
+      "detail": "MACD memotong signal line ke bawah 2 hari lalu"
     },
     {
       "id": "obv_konfirmasi_turun",
@@ -123,26 +105,26 @@
       "direction": "neutral",
       "score": 0,
       "label": "Volatilitas ekstrem",
-      "detail": "ATR 9.02% dari harga - persentil 100 dalam 180 hari"
+      "detail": "ATR 8.45% dari harga - persentil 99 dalam 180 hari"
     },
     {
       "id": "fear_greed",
       "category": "sentiment",
       "kind": "score",
       "direction": "bullish",
-      "score": 84,
+      "score": 88,
       "label": "Sentimen pasar: Extreme Fear",
-      "detail": "Fear & Greed Index 8 (Extreme Fear)"
+      "detail": "Fear & Greed Index 6 (Extreme Fear)"
     }
   ],
   "scores": {
-    "composite": -4,
+    "composite": -6,
     "label": "netral",
     "by_category": {
       "trend": -70,
       "momentum": 0,
-      "volatility": -5,
-      "sentiment": 84
+      "volatility": -25,
+      "sentiment": 88
     },
     "weights_used": {
       "trend": 0.35,
@@ -154,7 +136,7 @@
   },
   "meta": {
     "candles_used": 200,
-    "fetched_at": "2026-12-06T08:06:50+00:00",
+    "fetched_at": "2026-12-07T08:53:32+00:00",
     "fetch_errors": {},
     "scoring_version": 2
   }
