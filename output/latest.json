@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-09T11:56:54+00:00",
-  "data_as_of": "2026-12-08",
+  "generated_at": "2026-12-10T14:49:34+00:00",
+  "data_as_of": "2026-12-09",
   "symbol": "BTCUSDT",
   "price": {
-    "close": 47328.08,
-    "open": 47427.88,
-    "high": 48168.0,
-    "low": 46191.05,
-    "change_1d_pct": -0.21,
-    "change_7d_pct": -20.72,
-    "change_30d_pct": -36.77
+    "close": 50433.05,
+    "open": 47328.09,
+    "high": 51100.24,
+    "low": 46830.64,
+    "change_1d_pct": 6.56,
+    "change_7d_pct": -14.43,
+    "change_30d_pct": -33.08
   },
   "indicators": {
-    "rsi14": 25.38,
-    "ma20": 56236.67,
-    "ma50": 67839.62,
-    "macd_line": -5990.97,
-    "macd_signal": -5238.13,
-    "macd_hist": -752.83,
-    "bb_upper": 68709.72,
-    "bb_middle": 56236.67,
-    "bb_lower": 43763.62,
-    "bb_percent_b": 0.143,
-    "volume": 25943.59,
-    "volume_ma20": 41640.7,
-    "volume_ratio": 0.62,
-    "atr14": 3715.65,
-    "atr_pct": 7.851,
-    "atr_pct_percentile": 97.5,
-    "adx14": 54.06,
-    "plus_di": 10.66,
-    "minus_di": 38.92,
+    "rsi14": 34.49,
+    "ma20": 55658.98,
+    "ma50": 67187.72,
+    "macd_line": -5670.1,
+    "macd_signal": -5324.53,
+    "macd_hist": -345.57,
+    "bb_upper": 68083.39,
+    "bb_middle": 55658.98,
+    "bb_lower": 43234.58,
+    "bb_percent_b": 0.29,
+    "volume": 41122.07,
+    "volume_ma20": 42702.82,
+    "volume_ratio": 0.96,
+    "atr14": 3755.21,
+    "atr_pct": 7.446,
+    "atr_pct_percentile": 96.9,
+    "adx14": 53.05,
+    "plus_di": 15.37,
+    "minus_di": 35.76,
     "obv_above_sma20": false
   },
   "sentiment": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear",
-      "date": "2026-12-09",
-      "value_yesterday": 7
+      "date": "2026-12-10",
+      "value_yesterday": 5
     },
-    "btc_dominance_pct": 55.74,
-    "market_cap_change_24h_pct": -1.8
+    "btc_dominance_pct": 54.45,
+    "market_cap_change_24h_pct": -4.38
   },
   "signals": [
     {
@@ -51,7 +51,7 @@
       "direction": "bearish",
       "score": -40,
       "label": "MA20 di bawah MA50",
-      "detail": "MA20 56,237 < MA50 67,840 - struktur tren jangka pendek turun"
+      "detail": "MA20 55,659 < MA50 67,188 - struktur tren jangka pendek turun"
     },
     {
       "id": "price_below_ma50",
@@ -60,7 +60,7 @@
       "direction": "bearish",
       "score": -30,
       "label": "Harga di bawah MA50",
-      "detail": "Close 47,328 vs MA50 67,840"
+      "detail": "Close 50,433 vs MA50 67,188"
     },
     {
       "id": "adx_tren_kuat",
@@ -69,16 +69,16 @@
       "direction": "neutral",
       "score": 0,
       "label": "Tren kuat",
-      "detail": "ADX(14) 54.1 - +DI 10.7 vs -DI 38.9"
+      "detail": "ADX(14) 53.0 - +DI 15.4 vs -DI 35.8"
     },
     {
-      "id": "rsi_oversold",
+      "id": "rsi_lemah",
       "category": "momentum",
       "kind": "score",
       "direction": "bullish",
-      "score": 50,
-      "label": "RSI oversold",
-      "detail": "RSI(14) 25.4 di bawah 30"
+      "score": 25,
+      "label": "RSI lemah",
+      "detail": "RSI(14) 34.5 mendekati wilayah oversold"
     },
     {
       "id": "macd_hist_negatif",
@@ -87,7 +87,7 @@
       "direction": "bearish",
       "score": -25,
       "label": "Histogram MACD negatif",
-      "detail": "Histogram -752.8 - momentum masih di sisi turun"
+      "detail": "Histogram -345.6 - momentum masih di sisi turun"
     },
     {
       "id": "obv_konfirmasi_turun",
@@ -105,7 +105,7 @@
       "direction": "neutral",
       "score": 0,
       "label": "Volatilitas ekstrem",
-      "detail": "ATR 7.85% dari harga - persentil 98 dalam 180 hari"
+      "detail": "ATR 7.45% dari harga - persentil 97 dalam 180 hari"
     },
     {
       "id": "fear_greed",
@@ -118,11 +118,11 @@
     }
   ],
   "scores": {
-    "composite": 0,
+    "composite": -6,
     "label": "netral",
     "by_category": {
       "trend": -70,
-      "momentum": 25,
+      "momentum": 0,
       "volatility": -25,
       "sentiment": 90
     },
@@ -136,7 +136,7 @@
   },
   "meta": {
     "candles_used": 200,
-    "fetched_at": "2026-12-09T11:56:54+00:00",
+    "fetched_at": "2026-12-10T14:49:34+00:00",
     "fetch_errors": {},
     "scoring_version": 2
   }
