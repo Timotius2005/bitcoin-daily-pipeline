@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-11T15:44:41+00:00",
-  "data_as_of": "2026-12-10",
+  "generated_at": "2026-12-12T15:03:25+00:00",
+  "data_as_of": "2026-12-11",
   "symbol": "BTCUSDT",
   "price": {
-    "close": 46920.25,
-    "open": 50431.94,
-    "high": 50434.99,
-    "low": 46693.0,
-    "change_1d_pct": -6.97,
-    "change_7d_pct": -11.23,
-    "change_30d_pct": -36.42
+    "close": 46962.88,
+    "open": 46921.02,
+    "high": 47441.16,
+    "low": 45649.23,
+    "change_1d_pct": 0.09,
+    "change_7d_pct": 3.22,
+    "change_30d_pct": -36.55
   },
   "indicators": {
-    "rsi14": 30.02,
-    "ma20": 55057.42,
-    "ma50": 66444.26,
-    "macd_line": -5634.32,
-    "macd_signal": -5386.48,
-    "macd_hist": -247.83,
-    "bb_upper": 67942.42,
-    "bb_middle": 55057.42,
-    "bb_lower": 42172.42,
-    "bb_percent_b": 0.184,
-    "volume": 32143.04,
-    "volume_ma20": 42403.68,
-    "volume_ratio": 0.76,
-    "atr14": 3754.27,
-    "atr_pct": 8.001,
-    "atr_pct_percentile": 97.5,
-    "adx14": 52.13,
-    "plus_di": 14.28,
-    "minus_di": 33.48,
+    "rsi14": 30.14,
+    "ma20": 54394.78,
+    "ma50": 65755.2,
+    "macd_line": -5538.67,
+    "macd_signal": -5416.92,
+    "macd_hist": -121.75,
+    "bb_upper": 67511.54,
+    "bb_middle": 54394.78,
+    "bb_lower": 41278.01,
+    "bb_percent_b": 0.217,
+    "volume": 27850.94,
+    "volume_ma20": 41368.32,
+    "volume_ratio": 0.67,
+    "atr14": 3614.1,
+    "atr_pct": 7.696,
+    "atr_pct_percentile": 96.4,
+    "adx14": 51.46,
+    "plus_di": 13.77,
+    "minus_di": 34.35,
     "obv_above_sma20": false
   },
   "sentiment": {
     "fear_greed": {
-      "value": 5,
+      "value": 7,
       "classification": "Extreme Fear",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "value_yesterday": 5
     },
-    "btc_dominance_pct": 54.03,
-    "market_cap_change_24h_pct": -5.31
+    "btc_dominance_pct": 54.47,
+    "market_cap_change_24h_pct": -0.56
   },
   "signals": [
     {
@@ -51,7 +51,7 @@
       "direction": "bearish",
       "score": -40,
       "label": "MA20 di bawah MA50",
-      "detail": "MA20 55,057 < MA50 66,444 - struktur tren jangka pendek turun"
+      "detail": "MA20 54,395 < MA50 65,755 - struktur tren jangka pendek turun"
     },
     {
       "id": "price_below_ma50",
@@ -60,7 +60,7 @@
       "direction": "bearish",
       "score": -30,
       "label": "Harga di bawah MA50",
-      "detail": "Close 46,920 vs MA50 66,444"
+      "detail": "Close 46,963 vs MA50 65,755"
     },
     {
       "id": "adx_tren_kuat",
@@ -69,7 +69,7 @@
       "direction": "neutral",
       "score": 0,
       "label": "Tren kuat",
-      "detail": "ADX(14) 52.1 - +DI 14.3 vs -DI 33.5"
+      "detail": "ADX(14) 51.5 - +DI 13.8 vs -DI 34.4"
     },
     {
       "id": "rsi_lemah",
@@ -78,7 +78,7 @@
       "direction": "bullish",
       "score": 25,
       "label": "RSI lemah",
-      "detail": "RSI(14) 30.0 mendekati wilayah oversold"
+      "detail": "RSI(14) 30.1 mendekati wilayah oversold"
     },
     {
       "id": "macd_hist_negatif",
@@ -87,7 +87,7 @@
       "direction": "bearish",
       "score": -25,
       "label": "Histogram MACD negatif",
-      "detail": "Histogram -247.8 - momentum masih di sisi turun"
+      "detail": "Histogram -121.7 - momentum masih di sisi turun"
     },
     {
       "id": "obv_konfirmasi_turun",
@@ -105,26 +105,26 @@
       "direction": "neutral",
       "score": 0,
       "label": "Volatilitas ekstrem",
-      "detail": "ATR 8.00% dari harga - persentil 98 dalam 180 hari"
+      "detail": "ATR 7.70% dari harga - persentil 96 dalam 180 hari"
     },
     {
       "id": "fear_greed",
       "category": "sentiment",
       "kind": "score",
       "direction": "bullish",
-      "score": 90,
+      "score": 86,
       "label": "Sentimen pasar: Extreme Fear",
-      "detail": "Fear & Greed Index 5 (Extreme Fear)"
+      "detail": "Fear & Greed Index 7 (Extreme Fear)"
     }
   ],
   "scores": {
-    "composite": -6,
+    "composite": -7,
     "label": "netral",
     "by_category": {
       "trend": -70,
       "momentum": 0,
       "volatility": -25,
-      "sentiment": 90
+      "sentiment": 86
     },
     "weights_used": {
       "trend": 0.35,
@@ -136,7 +136,7 @@
   },
   "meta": {
     "candles_used": 200,
-    "fetched_at": "2026-12-11T15:44:41+00:00",
+    "fetched_at": "2026-12-12T15:03:25+00:00",
     "fetch_errors": {},
     "scoring_version": 2
   }
