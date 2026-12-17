@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-17T06:32:25+00:00",
+  "data_as_of": "2026-12-16",
+  "symbol": "BTCUSDT",
+  "price": {
+    "close": 44038.03,
+    "open": 44306.36,
+    "high": 45239.99,
+    "low": 42507.0,
+    "change_1d_pct": -0.61,
+    "change_7d_pct": -12.68,
+    "change_30d_pct": -32.13
+  },
+  "indicators": {
+    "rsi14": 27.17,
+    "ma20": 50689.87,
+    "ma50": 62275.58,
+    "macd_line": -5027.63,
+    "macd_signal": -5203.64,
+    "macd_hist": 176.0,
+    "bb_upper": 63039.17,
+    "bb_middle": 50689.87,
+    "bb_lower": 38340.58,
+    "bb_percent_b": 0.231,
+    "volume": 34991.42,
+    "volume_ma20": 42523.02,
+    "volume_ratio": 0.82,
+    "atr14": 3186.21,
+    "atr_pct": 7.235,
+    "atr_pct_percentile": 94.2,
+    "adx14": 48.49,
+    "plus_di": 13.02,
+    "minus_di": 37.0,
+    "obv_above_sma20": false
+  },
+  "sentiment": {
+    "fear_greed": {
+      "value": 8,
+      "classification": "Extreme Fear",
+      "date": "2026-12-17",
+      "value_yesterday": 6
+    },
+    "btc_dominance_pct": 53.34,
+    "market_cap_change_24h_pct": -2.39
+  },
+  "signals": [
+    {
+      "id": "ma20_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -40,
+      "label": "MA20 di bawah MA50",
+      "detail": "MA20 50,690 < MA50 62,276 - struktur tren jangka pendek turun"
+    },
+    {
+      "id": "price_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -30,
+      "label": "Harga di bawah MA50",
+      "detail": "Close 44,038 vs MA50 62,276"
+    },
+    {
+      "id": "adx_tren_kuat",
+      "category": "trend",
+      "kind": "info",
+      "direction": "neutral",
+      "score": 0,
+      "label": "Tren kuat",
+      "detail": "ADX(14) 48.5 - +DI 13.0 vs -DI 37.0"
+    },
+    {
+      "id": "rsi_oversold",
+      "category": "momentum",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 50,
+      "label": "RSI oversold",
+      "detail": "RSI(14) 27.2 di bawah 30"
+    },
+    {
+      "id": "macd_hist_positif",
+      "category": "momentum",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 25,
+      "label": "Histogram MACD positif",
+      "detail": "Histogram 176.0 - momentum masih di sisi naik"
+    },
+    {
+      "id": "obv_konfirmasi_turun",
+      "category": "volatility",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -25,
+      "label": "Volume mengonfirmasi penurunan",
+      "detail": "OBV di bawah rata-rata 20 hari, harga di bawah MA20"
+    },
+    {
+      "id": "atr_volatilitas_ekstrem",
+      "category": "volatility",
+      "kind": "info",
+      "direction": "neutral",
+      "score": 0,
+      "label": "Volatilitas ekstrem",
+      "detail": "ATR 7.24% dari harga - persentil 94 dalam 180 hari"
+    },
+    {
+      "id": "fear_greed",
+      "category": "sentiment",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 84,
+      "label": "Sentimen pasar: Extreme Fear",
+      "detail": "Fear & Greed Index 8 (Extreme Fear)"
+    }
+  ],
+  "scores": {
+    "composite": 12,
+    "label": "netral",
+    "by_category": {
+      "trend": -70,
+      "momentum": 75,
+      "volatility": -25,
+      "sentiment": 84
+    },
+    "weights_used": {
+      "trend": 0.35,
+      "momentum": 0.25,
+      "sentiment": 0.25,
+      "volatility": 0.15
+    },
+    "adjustments": []
+  },
+  "meta": {
+    "candles_used": 200,
+    "fetched_at": "2026-12-17T06:32:25+00:00",
+    "fetch_errors": {},
+    "scoring_version": 2
+  }
+}
