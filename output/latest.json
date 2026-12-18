@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T06:32:25+00:00",
-  "data_as_of": "2026-12-16",
+  "generated_at": "2026-12-18T05:51:43+00:00",
+  "data_as_of": "2026-12-17",
   "symbol": "BTCUSDT",
   "price": {
-    "close": 44038.03,
-    "open": 44306.36,
-    "high": 45239.99,
-    "low": 42507.0,
-    "change_1d_pct": -0.61,
-    "change_7d_pct": -12.68,
-    "change_30d_pct": -32.13
+    "close": 44843.37,
+    "open": 44038.32,
+    "high": 46493.32,
+    "low": 43869.14,
+    "change_1d_pct": 1.83,
+    "change_7d_pct": -4.43,
+    "change_30d_pct": -30.95
   },
   "indicators": {
-    "rsi14": 27.17,
-    "ma20": 50689.87,
-    "ma50": 62275.58,
-    "macd_line": -5027.63,
-    "macd_signal": -5203.64,
-    "macd_hist": 176.0,
-    "bb_upper": 63039.17,
-    "bb_middle": 50689.87,
-    "bb_lower": 38340.58,
-    "bb_percent_b": 0.231,
-    "volume": 34991.42,
-    "volume_ma20": 42523.02,
-    "volume_ratio": 0.82,
-    "atr14": 3186.21,
-    "atr_pct": 7.235,
-    "atr_pct_percentile": 94.2,
-    "adx14": 48.49,
-    "plus_di": 13.02,
-    "minus_di": 37.0,
+    "rsi14": 30.04,
+    "ma20": 49935.89,
+    "ma50": 61545.58,
+    "macd_line": -4877.06,
+    "macd_signal": -5138.32,
+    "macd_hist": 261.26,
+    "bb_upper": 61768.76,
+    "bb_middle": 49935.89,
+    "bb_lower": 38103.02,
+    "bb_percent_b": 0.285,
+    "volume": 28590.17,
+    "volume_ma20": 42902.38,
+    "volume_ratio": 0.67,
+    "atr14": 3146.06,
+    "atr_pct": 7.016,
+    "atr_pct_percentile": 93.1,
+    "adx14": 47.85,
+    "plus_di": 15.09,
+    "minus_di": 34.8,
     "obv_above_sma20": false
   },
   "sentiment": {
@@ -40,8 +40,8 @@
       "date": "2026-12-17",
       "value_yesterday": 6
     },
-    "btc_dominance_pct": 53.34,
-    "market_cap_change_24h_pct": -2.39
+    "btc_dominance_pct": 53.09,
+    "market_cap_change_24h_pct": -2.71
   },
   "signals": [
     {
@@ -51,7 +51,7 @@
       "direction": "bearish",
       "score": -40,
       "label": "MA20 di bawah MA50",
-      "detail": "MA20 50,690 < MA50 62,276 - struktur tren jangka pendek turun"
+      "detail": "MA20 49,936 < MA50 61,546 - struktur tren jangka pendek turun"
     },
     {
       "id": "price_below_ma50",
@@ -60,7 +60,7 @@
       "direction": "bearish",
       "score": -30,
       "label": "Harga di bawah MA50",
-      "detail": "Close 44,038 vs MA50 62,276"
+      "detail": "Close 44,843 vs MA50 61,546"
     },
     {
       "id": "adx_tren_kuat",
@@ -69,16 +69,16 @@
       "direction": "neutral",
       "score": 0,
       "label": "Tren kuat",
-      "detail": "ADX(14) 48.5 - +DI 13.0 vs -DI 37.0"
+      "detail": "ADX(14) 47.8 - +DI 15.1 vs -DI 34.8"
     },
     {
-      "id": "rsi_oversold",
+      "id": "rsi_lemah",
       "category": "momentum",
       "kind": "score",
       "direction": "bullish",
-      "score": 50,
-      "label": "RSI oversold",
-      "detail": "RSI(14) 27.2 di bawah 30"
+      "score": 25,
+      "label": "RSI lemah",
+      "detail": "RSI(14) 30.0 mendekati wilayah oversold"
     },
     {
       "id": "macd_hist_positif",
@@ -87,7 +87,7 @@
       "direction": "bullish",
       "score": 25,
       "label": "Histogram MACD positif",
-      "detail": "Histogram 176.0 - momentum masih di sisi naik"
+      "detail": "Histogram 261.3 - momentum masih di sisi naik"
     },
     {
       "id": "obv_konfirmasi_turun",
@@ -105,7 +105,7 @@
       "direction": "neutral",
       "score": 0,
       "label": "Volatilitas ekstrem",
-      "detail": "ATR 7.24% dari harga - persentil 94 dalam 180 hari"
+      "detail": "ATR 7.02% dari harga - persentil 93 dalam 180 hari"
     },
     {
       "id": "fear_greed",
@@ -118,11 +118,11 @@
     }
   ],
   "scores": {
-    "composite": 12,
+    "composite": 5,
     "label": "netral",
     "by_category": {
       "trend": -70,
-      "momentum": 75,
+      "momentum": 50,
       "volatility": -25,
       "sentiment": 84
     },
@@ -136,7 +136,7 @@
   },
   "meta": {
     "candles_used": 200,
-    "fetched_at": "2026-12-17T06:32:25+00:00",
+    "fetched_at": "2026-12-18T05:51:43+00:00",
     "fetch_errors": {},
     "scoring_version": 2
   }
