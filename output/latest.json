@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-25T06:55:04+00:00",
-  "data_as_of": "2026-12-24",
+  "generated_at": "2026-12-26T06:35:30+00:00",
+  "data_as_of": "2026-12-25",
   "symbol": "BTCUSDT",
   "price": {
-    "close": 49212.94,
-    "open": 47067.7,
-    "high": 49964.84,
-    "low": 46889.68,
-    "change_1d_pct": 4.56,
-    "change_7d_pct": 9.74,
-    "change_30d_pct": -17.75
+    "close": 49907.12,
+    "open": 49212.94,
+    "high": 50704.68,
+    "low": 49100.0,
+    "change_1d_pct": 1.41,
+    "change_7d_pct": 9.11,
+    "change_30d_pct": -17.45
   },
   "indicators": {
-    "rsi14": 47.31,
-    "ma20": 46567.88,
-    "ma50": 57196.63,
-    "macd_line": -2762.26,
-    "macd_signal": -3829.15,
-    "macd_hist": 1066.89,
-    "bb_upper": 49995.84,
-    "bb_middle": 46567.88,
-    "bb_lower": 43139.92,
-    "bb_percent_b": 0.886,
-    "volume": 30220.46,
-    "volume_ma20": 33931.83,
-    "volume_ratio": 0.89,
-    "atr14": 2933.01,
-    "atr_pct": 5.96,
-    "atr_pct_percentile": 88.1,
-    "adx14": 37.75,
-    "plus_di": 22.71,
-    "minus_di": 24.78,
+    "rsi14": 49.14,
+    "ma20": 46909.3,
+    "ma50": 56673.01,
+    "macd_line": -2344.27,
+    "macd_signal": -3532.17,
+    "macd_hist": 1187.9,
+    "bb_upper": 50237.94,
+    "bb_middle": 46909.3,
+    "bb_lower": 43580.65,
+    "bb_percent_b": 0.95,
+    "volume": 23880.16,
+    "volume_ma20": 28593.24,
+    "volume_ratio": 0.84,
+    "atr14": 2838.13,
+    "atr_pct": 5.687,
+    "atr_pct_percentile": 87.5,
+    "adx14": 35.07,
+    "plus_di": 23.66,
+    "minus_di": 23.78,
     "obv_above_sma20": true
   },
   "sentiment": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear",
-      "date": "2026-12-25",
-      "value_yesterday": 13
+      "date": "2026-12-26",
+      "value_yesterday": 15
     },
-    "btc_dominance_pct": 54.54,
-    "market_cap_change_24h_pct": 0.06
+    "btc_dominance_pct": 55.24,
+    "market_cap_change_24h_pct": -5.52
   },
   "signals": [
     {
@@ -51,7 +51,7 @@
       "direction": "bearish",
       "score": -40,
       "label": "MA20 di bawah MA50",
-      "detail": "MA20 46,568 < MA50 57,197 - struktur tren jangka pendek turun"
+      "detail": "MA20 46,909 < MA50 56,673 - struktur tren jangka pendek turun"
     },
     {
       "id": "price_below_ma50",
@@ -60,7 +60,7 @@
       "direction": "bearish",
       "score": -30,
       "label": "Harga di bawah MA50",
-      "detail": "Close 49,213 vs MA50 57,197"
+      "detail": "Close 49,907 vs MA50 56,673"
     },
     {
       "id": "adx_tren_kuat",
@@ -69,7 +69,7 @@
       "direction": "neutral",
       "score": 0,
       "label": "Tren kuat",
-      "detail": "ADX(14) 37.8 - +DI 22.7 vs -DI 24.8"
+      "detail": "ADX(14) 35.1 - +DI 23.7 vs -DI 23.8"
     },
     {
       "id": "macd_hist_positif",
@@ -78,7 +78,7 @@
       "direction": "bullish",
       "score": 25,
       "label": "Histogram MACD positif",
-      "detail": "Histogram 1,066.9 - momentum masih di sisi naik"
+      "detail": "Histogram 1,187.9 - momentum masih di sisi naik"
     },
     {
       "id": "obv_konfirmasi_naik",
@@ -118,7 +118,7 @@
   },
   "meta": {
     "candles_used": 200,
-    "fetched_at": "2026-12-25T06:55:04+00:00",
+    "fetched_at": "2026-12-26T06:35:30+00:00",
     "fetch_errors": {},
     "scoring_version": 2
   }
