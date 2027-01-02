@@ -1,0 +1,116 @@
+{
+  "generated_at": "2027-01-02T07:01:31+00:00",
+  "data_as_of": "2027-01-01",
+  "symbol": "BTCUSDT",
+  "price": {
+    "close": 47381.01,
+    "open": 49382.95,
+    "high": 49657.06,
+    "low": 47021.51,
+    "change_1d_pct": -4.05,
+    "change_7d_pct": -5.06,
+    "change_30d_pct": -19.6
+  },
+  "indicators": {
+    "rsi14": 42.94,
+    "ma20": 47377.54,
+    "ma50": 53098.78,
+    "macd_line": -1079.87,
+    "macd_signal": -1784.02,
+    "macd_hist": 704.15,
+    "bb_upper": 51137.84,
+    "bb_middle": 47377.54,
+    "bb_lower": 43617.23,
+    "bb_percent_b": 0.5,
+    "volume": 17102.49,
+    "volume_ma20": 23556.74,
+    "volume_ratio": 0.73,
+    "atr14": 2539.31,
+    "atr_pct": 5.359,
+    "atr_pct_percentile": 85.8,
+    "adx14": 22.89,
+    "plus_di": 22.36,
+    "minus_di": 24.36,
+    "obv_above_sma20": false
+  },
+  "sentiment": {
+    "fear_greed": {
+      "value": 12,
+      "classification": "Extreme Fear",
+      "date": "2027-01-02",
+      "value_yesterday": 19
+    },
+    "btc_dominance_pct": 54.75,
+    "market_cap_change_24h_pct": -7.78
+  },
+  "signals": [
+    {
+      "id": "ma20_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -40,
+      "label": "MA20 di bawah MA50",
+      "detail": "MA20 47,378 < MA50 53,099 - struktur tren jangka pendek turun"
+    },
+    {
+      "id": "price_below_ma50",
+      "category": "trend",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -30,
+      "label": "Harga di bawah MA50",
+      "detail": "Close 47,381 vs MA50 53,099"
+    },
+    {
+      "id": "macd_hist_positif",
+      "category": "momentum",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 25,
+      "label": "Histogram MACD positif",
+      "detail": "Histogram 704.1 - momentum masih di sisi naik"
+    },
+    {
+      "id": "obv_divergensi_bearish",
+      "category": "volatility",
+      "kind": "score",
+      "direction": "bearish",
+      "score": -20,
+      "label": "Kenaikan tanpa dukungan volume",
+      "detail": "Harga di atas MA20 tapi OBV di bawah rata-rata 20 hari"
+    },
+    {
+      "id": "fear_greed",
+      "category": "sentiment",
+      "kind": "score",
+      "direction": "bullish",
+      "score": 76,
+      "label": "Sentimen pasar: Extreme Fear",
+      "detail": "Fear & Greed Index 12 (Extreme Fear)"
+    }
+  ],
+  "scores": {
+    "composite": -2,
+    "label": "netral",
+    "by_category": {
+      "trend": -70,
+      "momentum": 25,
+      "volatility": -20,
+      "sentiment": 76
+    },
+    "weights_used": {
+      "trend": 0.35,
+      "momentum": 0.25,
+      "sentiment": 0.25,
+      "volatility": 0.15
+    },
+    "adjustments": []
+  },
+  "meta": {
+    "candles_used": 200,
+    "fetched_at": "2027-01-02T07:01:30+00:00",
+    "fetch_errors": {},
+    "scoring_version": 2
+  }
+}
